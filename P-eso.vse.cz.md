@@ -9,7 +9,7 @@
 2. Zde uvidíte složku `public_html` (symlink na složku `/home/httpd/html/users/xname/`). Do této složky budete nahrávat své zdrojové kódy. 
     - např. jestli tam nahrajete složku `cv01` obsahující soubor `index.php`, tak tato stránka bude dostupná na adrese https://eso.vse.cz/~xname/cv01/
     - odpovídá to tedy tomuto path `/home/httpd/html/users/xname/cv01/index.php`
-    - Nesmíte své soubory nahrávat mimo této složky `public_html` a také nesmíte manipulovat se soubory a složkami mimo této složky.
+    - Nesmíte své soubory nahrávat mimo složku `public_html` a také nesmíte manipulovat se soubory a složkami, které nejsou v této složce.
 3. Vedle složky `public_html` uvidíte soubor `mysql-heslo.txt`, ve kterém najdete **heslo** do své MySQL databáze a do phpmyadmin **http://eso.vse.cz/myadmin**
 
 ![image](https://user-images.githubusercontent.com/20724910/218310318-5e830962-1185-4674-a96a-767e91fc1a4b.png)
