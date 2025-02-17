@@ -35,7 +35,7 @@
 
 ## Docházka
 - Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrální práci
-- Stav bodů za semestr: https://dev.itake.cz/attendance/#fedcba
+- Stav bodů za semestr: https://dev.gotake.cz/attendance/#fedcba
 
 ## Ukázkové kódy
 - Hlavní činnost na cvičeních bude psaní a vysvětlování kódu
