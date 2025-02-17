@@ -25,7 +25,7 @@
 - Funkce, návratová hodnota, parametry funkce, reference,
 - KONSTANTY
 
-## Zjednodušená architektura webových aplikací
+## Zjednodušená architektura webových aplikací v PHP
 
 ![image](https://user-images.githubusercontent.com/20724910/218448407-ab152586-78cb-4567-ac74-d8c841c17e27.png)
 
