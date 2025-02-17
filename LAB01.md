@@ -27,7 +27,7 @@
 
 ## Zjednodušená architektura webových aplikací v PHP
 
-![image](https://user-images.githubusercontent.com/20724910/218448407-ab152586-78cb-4567-ac74-d8c841c17e27.png)
+![image](https://github.com/user-attachments/assets/6cfd4192-d076-400f-b54b-f3a18aa3d4ee)
 
 
 ## Bodovaná samostatná práce
