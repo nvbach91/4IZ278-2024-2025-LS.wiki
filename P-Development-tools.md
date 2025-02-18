@@ -28,7 +28,7 @@
 
 ### Instalace XAMPP (lokální Apache server pro vývojové účely)
 - https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/ (nejnovější verze 8.x.x installer)
-- Vytvořte si odkaz na soubor XAMPP Control Panel **`C:\xampp\xampp-control.exe`** a dejte ho na plochu
+- Vytvořte si zástupci na soubor XAMPP Control Panel **`C:\xampp\xampp-control.exe`** a dejte ho na plochu
 - Otevřete XAMPP Control Panel a u **Apache** klikněte na start
 - V Google Chrome zadejte url **`http://localhost`**, měla by se Vám zobrazit domovská stránka XAMPP
 - V průzkumníku Windows otevřete složku **`C:\xampp\htdocs`** a zde smažte vše
