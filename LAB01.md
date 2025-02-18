@@ -31,7 +31,7 @@
 
 
 ## Bodovaná samostatná práce
-- Vytvořte složku `cv01` a otevřete ji v IDE
+- Vytvořte složku `cv01` a otevřete ji v editoru
 - Zde vytvořte prázdný soubor `index.php`
 - Do souboru `index.php` vložte základní HTML5 kostru
 - Napište osobní či firemní vizitku v HTML a nastylujte ji (viz např. [zde](https://www.google.com/search?tbm=isch&q=business+card)). Vizitka bude obsahovat následující informace:
