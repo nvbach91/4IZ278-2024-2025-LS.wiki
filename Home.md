@@ -63,7 +63,8 @@
 - Hodnocení: max. 100 bodů, min. 60 bodů, standardní bodová škála
 - 10b za domácí úkoly, aktivita na cvičeních
 - 50b (min. 25b) za semestrální projekt - webová aplikace v PHP + MySQL (+HTML, CSS, JS), viz [zadání](https://github.com/nvbach91/4IZ278-2024-2025-LS/wiki/P-Project-Assignment)
-- 40b (min. 20b) za závěrečný test
+- 30b (min. 15b) za závěrečný test
+- 10b za průběžné testy na přednáškách
 
 ## Prerekvizity předmětu
 > U studentů se předpokládají znalosti frontendových technologií (HTML, CSS a Javascript) na úrovni kurzu 4IZ268
