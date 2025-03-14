@@ -1,5 +1,7 @@
 # Cvičení 04 - File is the path to the dark site.
 
+<h1>POZOR: v LS 2024/2025 bude toto cvičení spojeni s dalším cvičením</h1>
+
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni (02, 03, 04)
 
