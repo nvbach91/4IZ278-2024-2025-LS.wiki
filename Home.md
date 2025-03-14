@@ -83,13 +83,13 @@
 | Pátek | 21.02.2025 | LAB01                        |
 | Pátek | 28.02.2025 | LAB02                        |
 | Pátek | 07.03.2025 | LAB03                        |
-| Pátek | 14.03.2025 | LAB04                        |
-| Pátek | 21.03.2025 | LAB05                        |
-| Pátek | 28.03.2025 | LAB06                        |
-| Pátek | 04.04.2025 | LAB07                        |
+| Pátek | 14.03.2025 | LAB04 + LAB05                |
+| Pátek | 21.03.2025 | LAB06                        |
+| Pátek | 28.03.2025 | LAB07                        |
+| Pátek | 04.04.2025 | LAB08                        |
 | Pátek | 11.04.2025 | Inovační týden (samostudium) |
 | Pátek | 18.04.2025 | Velikonoce (samostudium)     |
-| Pátek | 25.04.2025 | LAB10                        |
+| Pátek | 25.04.2025 | LAB11                        |
 | Pátek | 02.05.2025 | Děkanský den (samostudium)   |
 | Pátek | 09.05.2025 | LAB12                        |
 | Pátek | 16.05.2025 | LAB13                        |
