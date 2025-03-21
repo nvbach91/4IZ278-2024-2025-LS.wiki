@@ -72,6 +72,8 @@ $characters = $statement->fetchAll(PDO::FETCH_ASSOC);
 ?>
 ```
 
+<h1>POZOR: v LS 2024/2025 toto zadání úkolu neplatí. Platí zadání úkolu dalšího cvičení.</h1>
+
 ## Bodovaná samostatná práce
 - Vytvořte strukturu tříd a rozhraní pro práci s databází MySQL. Struktura tříd bude umožňovat operace jako čtení, zápis, změna a odstranění záznamů z jedné tabulky.
 
