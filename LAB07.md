@@ -34,11 +34,11 @@ $statement = $pdo->query($sql);
 - Vytvořte si novou tabulku `cv07_goods` v databázi s touto strukturou
 ```sql
 CREATE TABLE `cv07_goods` (
-  `good_id`     INT NOT NULL AUTO_INCREMENT , 
-  `name`        VARCHAR(255) NOT NULL       , 
-  `price`       VARCHAR(255) NOT NULL       , 
-  `description` TEXT NOT NULL DEFAULT ''    ,
-  `img`         TEXT NOT NULL DEFAULT ''    , 
+  `good_id`     INT          NOT NULL AUTO_INCREMENT , 
+  `name`        VARCHAR(255) NOT NULL                , 
+  `price`       VARCHAR(255) NOT NULL                , 
+  `description` TEXT         NOT NULL DEFAULT ''     ,
+  `img`         TEXT         NOT NULL DEFAULT ''     , 
   PRIMARY KEY (`good_id`)
 );
 ```
