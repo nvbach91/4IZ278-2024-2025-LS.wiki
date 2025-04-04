@@ -14,7 +14,9 @@
   - https://github.com/janu-software/facebook-php-sdk
 
 ## Integrace externích dat
-![image](https://github.com/nvbach91/4IZ278-2024-2025-LS/assets/20724910/de62379c-fb7e-45a8-8e99-22625c7966ff)
+
+![image](https://github.com/user-attachments/assets/114b7c08-2fba-440a-bb9c-48713f8ce0d4)
+
 
 - příklady externích API:
   - https://jsonplaceholder.typicode.com/
