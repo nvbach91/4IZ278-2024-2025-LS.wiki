@@ -26,7 +26,7 @@
 
 - Vytvořte index na sloupci `email` pro urychlení vyhledávání záznamů podle emailu.
 - Index slouží k urychlení vyhledávání a dotazů v databázové tabulce. Bez indexu musí databáze procházet všechny řádky (tzv. full table scan), což je pomalé, hlavně u větších tabulek. Např. v tabulce s 10000 záznamy musí databáze projít všech 10000 rádků, aby našla shodu, nebo potvrdila, že shodu nenašla. S indexem naopak musí databáze projít pouze cca `log_2(10000)` = 13 záznamů, což je podstatně rychlejší.
-- Nastavte navíc také, aby hodnoty v tomto sloupci byly unikátní. Pokud nastavíte ve sloupci, aby obsahoval unikátní hodnoty, v rámci tabulky se automaticky zaindexují.
+- Nastavte navíc také, aby hodnoty v tomto sloupci byly unikátní, protože v této tabulce nebudeme chtít ukládat duplicitní hodnoty emailu. Pokud nastavíte ve sloupci, aby obsahoval unikátní hodnoty, v rámci tabulky se automaticky zaindexují.
 
 ![image](https://github.com/user-attachments/assets/10cee2c4-7b55-4ccd-8357-abd31f4fd05c)
 
