@@ -12,6 +12,7 @@
 - [rainbow table](https://en.wikipedia.org/wiki/Rainbow_table)
 - autentizace - zjištění totožnosti uživatele
 - autorizace - rozlišení rolí uživatelů
+- databázové indexování, unique, složitost vyhledávání a aktualizace
 - datum a čas: 
   - date, timezone, Y, m, d, l, H, h, i, s, a, mktime, strtotime, 
   - Y-m-d H:i:s (YYYY-MM-DD HH:mm:ss) do MySQL
