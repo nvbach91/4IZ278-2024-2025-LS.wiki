@@ -21,7 +21,8 @@
 ## Bodovaná samostatná práce
 - Nachystejte tabulku pro ukládání uživatelů s potřebnými atributy 
 
-![image](https://github.com/nvbach91/4IZ278-2024-2025-LS/assets/20724910/7eed1e88-648e-494c-9a97-53cd6d2cdbc3)
+![image](https://github.com/user-attachments/assets/6f80391c-1c2b-4a86-92a1-1288ddb89bc0)
+
 
 - Vytvořte registrační stránku, kde pro registraci budete vyžadovat pouze email a heslo. Heslo ukládejte do databáze v zahašované podobě pomocí funkce `password_hash`.
 - Při ukládání uživatele z registrace defaultně nastavte stupeň oprávnění `privilege` na `1` (běžný uživatel)
