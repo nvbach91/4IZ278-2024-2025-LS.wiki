@@ -19,12 +19,18 @@
   - https://www.w3schools.com/php/php_ref_date.asp
 
 ## Bodovaná samostatná práce
-- Nachystejte tabulku pro ukládání uživatelů s potřebnými atributy 
+- Nachystejte tabulku pro ukládání uživatelů s potřebnými atributy.
 
 ![image](https://github.com/user-attachments/assets/6f80391c-1c2b-4a86-92a1-1288ddb89bc0)
 
+- Vytvořte index na sloupci `email` pro urychlení vyhledávání záznamů podle emailu.
+- Index slouží k urychlení vyhledávání a dotazů v databázové tabulce. Bez indexu musí databáze procházet všechny řádky (tzv. full table scan), což je pomalé, hlavně u větších tabulek. Např. v tabulce s 10000 záznamy musí databáze projít všech 10000 rádků, aby našla shodu, nebo potvrdila, že shodu nenašla. S indexem naopak musí databáze projít pouze cca `log_2(10000)` = 13 záznamů, což je podstatně rychlejší.
+- Nastavte navíc také, aby hodnoty v tomto sloupci byly unikátní. Pokud nastavíte ve sloupci, aby obsahoval unikátní hodnoty, v rámci tabulky se automaticky zaindexují.
 
-- Vytvořte registrační stránku, kde pro registraci budete vyžadovat pouze email a heslo. Heslo ukládejte do databáze v zahašované podobě pomocí funkce `password_hash`.
+![image](https://github.com/user-attachments/assets/10cee2c4-7b55-4ccd-8357-abd31f4fd05c)
+
+
+- Vytvořte registrační stránku, kde pro registraci budete vyžadovat pouze email a heslo. Heslo ukládejte do databáze v zahašované podobě pomocí funkce `password_hash()`.
 - Při ukládání uživatele z registrace defaultně nastavte stupeň oprávnění `privilege` na `1` (běžný uživatel)
 - Zaregistrujte se několik krát a ručně v phpmyadmin u jednoho z nich změňte stupeň oprávnění `privilege` na `2` (manažer) a u jednoho dalšího nastavte hodnotu `3` (administrátor)
 - Vytvořte stránku pro přihlášení pomocí emailu a hesla. Heslo zde porovnáte s hashem pomocí funkce `password_verify`. Po přihlášení přesměrujte uživatele na hlavní stránku.
