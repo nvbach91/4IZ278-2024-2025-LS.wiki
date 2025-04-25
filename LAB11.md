@@ -23,6 +23,8 @@
 
 ## Bodovaná samostatná práce
 - Naimplementujte oba typy zamykání updatu produktů nebo kategorií dle popisu níže (RDMS concurrency control).
+
+(Facebook OAuth: přesunuto do dalšího cvičení, DÚ s facebookem nedělejte)
 - Naimplementujte přihlášení pomocí Facebook OAuth. Po přihlášení zobrazte v rámci možností základní údaje o uživateli: jméno, email, profilový obrázek, atd.
 
 ## Víceuživatelský přístup k modifikaci dat
