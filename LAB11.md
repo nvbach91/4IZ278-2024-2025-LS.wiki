@@ -81,7 +81,7 @@ $log->warning('warning');
 ?>
 ```
 
-## Facebook OAuth návod
+## Facebook OAuth návod (přesunuto do dalšího cvičení, DÚ s facebookem nedělejte)
 ![image](https://user-images.githubusercontent.com/20724910/55872556-959b2580-5b8d-11e9-92fc-df711d4e5fd9.png)
 
 ### Nastavení na straně Facebooku + jak získat `app_id` a `app_secret`
