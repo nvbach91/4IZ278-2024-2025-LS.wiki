@@ -107,10 +107,10 @@ $log->warning('warning');
 
 
 ## Domácí úkol
-- dodělat dnešní úlohy
+- dodělat dnešní úlohy (RDMS concurrency control)
 - Ukázkové řešení: 
   - https://eso.vse.cz/~nguv03/cv11/
-  - https://eso.vse.cz/~nguv03/cv11/facebook/
+  - ~~https://eso.vse.cz/~nguv03/cv11/facebook/~~
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv11/, https://eso.vse.cz/~xname/cv11/facebook
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2024-2025-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
