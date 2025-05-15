@@ -240,7 +240,7 @@ function readPresidents ($id) {
         [ 'id' => '2', 'name' => 'Joe Bidenen',     'job' => 'US President'    ],
         [ 'id' => '3', 'name' => 'Donald Trump',    'job' => 'US Ex-President' ],
     ];
-    if ($id) { // filter if there is $id
+    if ($id) { // filter if there is $id, obviously use SQL SELECT WHERE
         return array_values(array_filter($presidents, function ($president) use ($id) {
             return $president['id'] == $id;
         }));
