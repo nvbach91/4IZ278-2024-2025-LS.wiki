@@ -103,7 +103,7 @@ mail($to, $subject, $message, $headers);
   - **PHP Mailer** - viz [příklad](https://github.com/nvbach91/4IZ278-2024-2025-LS/tree/main/www/nguv03/cv13/PHPMailer.php)
     - jednoduchá, srozumitelná knihovna umožňující poslat např. HTML mail s přílohami nejen sendmailem, ale i přes SMTP server
     - pro základní použití stačí jen jeden soubor, pro komplexní instalaci využijte composer
-- Doporučeno využít SMTP služby např. GSuite, Sendgrid, Amazon SES - jsou na to knihovny
+- Doporučeno využít SMTP služby např. Google Workspace, Sendgrid, Amazon SES - jsou na to knihovny
 - obecné doporučení: neprovozujte vlastní SMTP server, musí se záplatovat, škálovat, balancovat, a pravděpodobně skončíte na blacklistu
 
 ## JSON
