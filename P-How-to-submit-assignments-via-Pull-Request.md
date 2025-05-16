@@ -1,4 +1,4 @@
-## Cílem je dostat vaše úkoly na [main branch](https://github.com/nvbach91/4IZ278-2024-2025-LS/tree/main/www/) skrze `code review` pomocí tzv. Pull Requestu
+## Cílem je dostat vaše práce na [main branch](https://github.com/nvbach91/4IZ278-2024-2025-LS/tree/main/www/) skrze `code review` pomocí tzv. Pull Requestu
 - v návodu se vyskytují placeholdery:
   - `USERNAME` nahraďte svým GitHub `username`
   - `XNAME` nahraďte svým školním `xname`
