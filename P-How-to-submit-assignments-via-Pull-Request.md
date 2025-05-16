@@ -10,7 +10,7 @@
 ## Postup
 - Vytvořte si ve svém PC složku `www`, v ní složku `XNAME` a v ní složku pro práci, kterou chcete odevzdat (např. `cv01`, `cv02`, `sp`) a kódy zde ukládejte
   - **vytvářejte názvy složek a souborů vždy malými písmeny (kromě souborů PHP tříd)**
-  - takže pro první cvičení budete mít např. tyto soubory: 
+  - takže pro prvním cvičení budete mít např. tyto soubory: 
     - `/www/XNAME/cv01/index.php`
     - `/www/XNAME/cv01/css/main.css`
 
