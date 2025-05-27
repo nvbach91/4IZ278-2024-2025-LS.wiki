@@ -23,7 +23,7 @@
 
 - Přetáhněte **celou** složku `www` na nahrávací plochu
 - Ověřte si, že se nahrály všechy potřebné soubory
-  - POZOR: pokud nahráváte projekt založený na nějakém frameworku, který využívá composer dependencies (např. Laravel), musíte nejprve složku `vendor` z projektu dočasně vyndat
+  - POZOR: pokud nahráváte projekt založený na nějakém frameworku, který využívá composer dependencies (např. Laravel), musíte nejprve složku `vendor` a případně `node_modules` ze složky projektu dočasně vyndat
 - Do `Commit change message` doplňte `XNAME-cv01`
 - Vyberte možnost `Create a new branch for this commit and start a pull request`
 - Do názvu branch napište `XNAME-cv01` viz obrázek
