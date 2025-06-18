@@ -99,7 +99,7 @@
 
 ## Termín pro odevzdání finální verze SP na GitHub
 - po odevzdání pilotní verze mají studenti čas k doladění projektu až do 48h před začátkem termínu praktické obhajoby
-- hotový projekt musí být odevzdán (včetně zdrojového kódu + odkaz a údaje k testování) k revizi alespoň 48h před zahájením obhajoby
+- hotový projekt musí být odevzdán (zdrojový kód, odkaz do aplikace, potřené údaje k testování) k revizi alespoň 48h před zahájením obhajoby
 - k hotovému projektu student dostane revizi, podle které se může připravit na obhajobu
 - během obhajoby student dostane k projektu dodatečné úkoly k vyřešení na místě
 - student musí mít s sebou vlastní počítač, na kterém je projekt připraven k vývoji
